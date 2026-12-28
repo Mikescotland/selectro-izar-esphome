@@ -36,7 +36,7 @@ web_server:
     username: !secret web_username
     password: !secret web_password
 external_components:
-  - source: github://SzczepanLeon/esphome-components@01464a25c704b7c4e7e272affbd82be23568cc74
+  - source: github://SzczepanLeon/esphome-components@ef88cd2fa514776ef7b3be79f8be6426164684ea
     components: [wmbus_common, wmbus_radio]
   # DEV: pin this to a tested commit or tag before shipping.
   - source: github://Mikescotland/selectro-izar-esphome@main

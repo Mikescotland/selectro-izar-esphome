@@ -1,3 +1,9 @@
+# v0.2.4-dev — dependency compatibility (2026-12-28)
+
+- Pin SzczepanLeon's wmbus component to `ef88cd2fa514776ef7b3be79f8be6426164684ea` to fix `format_hex` missing in ESPHome 2026.11+ (upstream single-file fix).
+- No changes to CC1101 pins, IZAR decoder or meter preferences.
+- Verify via ESPHome Clean Build Files followed by Install.
+
 # v0.2.4-dev
 
 - Add per-slot Decode Error text entity for 10 slots (`OK`, `UNASSIGNED`, `WAITING_FOR_TELEGRAM`, `STALE` or actual PRIOS error).
